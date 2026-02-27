@@ -125,9 +125,7 @@ export default function ProductsPage({ onSelectCategory }: ProductsPageProps) {
           <p className="text-gray-400 mb-8">
             Our pharmaceutical experts are available to assist you with product selection and recommendations
           </p>
-          <button 
-            onClick={() => onNavigate('contact')}
-            className="bg-white text-black hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all">
+          <button className="bg-white text-black hover:bg-gray-100 px-8 py-3 rounded-full font-semibold transition-all">
             Contact Our Team
           </button>
         </div>
